@@ -14,3 +14,6 @@ coverage
 /docs/13-prompts
 .DS_Store
 fe-prank/
+
+# macOS
+.DS_Store
